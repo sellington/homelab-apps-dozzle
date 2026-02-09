@@ -15,7 +15,7 @@ job "dozzle" {
       driver = "docker"
 
       config {
-        image = "amir20/dozzle@sha256:14a70c19c34c366e364b992908d4f387e5d61cf1759d4c914bc4c69c2fa151a7"
+        image = "amir20/dozzle@sha256:2d59d09503f2c947133a4f231fdeb1f4c99e23aa0d4137f81bb1a6318e0e06cf"
         ports = ["http"]
         volumes = [
           "/var/run/docker.sock:/var/run/docker.sock:ro",
